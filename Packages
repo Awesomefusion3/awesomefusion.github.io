@@ -40,7 +40,7 @@ Icon: file:///var/jb/Library/PreferenceBundles/PetalPrefs.bundle/PetalIcon.png
 Name: Petal
 
 Package: com.awesomefusion.sky
-Version: 1.0.2
+Version: 1.0.3
 Architecture: iphoneos-arm64
 Maintainer: awesomefusion
 Installed-Size: 1132
@@ -48,11 +48,11 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.
 Conflicts: com.aronsz26.lockscreenrestore
 Replaces: com.aronsz26.lockscreenrestore
 Provides: com.aronsz26.lockscreenrestore
-Filename: ./debs/Sky-1.0.2.deb
-Size: 336540
-MD5sum: c149a44f87a5d03c7cf46eff44b1ad1c
-SHA1: 06c488591c9bcad4f68bf7ee713328a1b3539696
-SHA256: 7057d011f05ef6266e97200a6406e306ef208737014a87938ca703e34d7ad9e7
+Filename: ./debs/Sky-1.0.3.deb
+Size: 336826
+MD5sum: b8194b3ee09937aedf165d32dd6bfbf7
+SHA1: 157f8ea3ca05817284d444f06dfa63d1b378d81d
+SHA256: d1438fd310c4445560901cb217c5bf1397772c2c175eb7d679454bb23de42573
 Section: Tweaks
 Description: Sky, iOS 15's codename, brings the iOS 15 Lock Screen back to iOS 16.  • The thin iOS 15 clock, the date below it and the big padlock, with a Clock Size slider • The Focus pill under the date • Notifications listed from the top with iOS 15's card shape • The iOS 15 music player with large artwork and a volume slider • The unlock animation and iOS 15's lighter icon label shadows • iOS 15's wallpapers (Live, Dynamic, Perspective Zoom and the iOS 15 wallpaper library), or iOS 16's with the iOS 14 and 15 wallpapers still there to add • Works with Petal and Nebula  Settings → Sky. One switch turns it all on or off, and every change applies live, no respring (only switching between iOS 15 and iOS 16 wallpapers needs one). Based on LockScreenRestore by aronsz26 (MIT).
 Author: awesomefusion, aronsz26
