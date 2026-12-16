@@ -3,6 +3,6 @@ Label: awesomefusion
 Suite: stable
 Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm64
+Architectures: iphoneos-arm64 iphoneos-arm
 Components: main
-Description: Petal, Nebula, Sky & Sydney for iOS 16
+Description: Petal, Nebula, Sky & Sydney for iOS 16, plus iOS 8 packages

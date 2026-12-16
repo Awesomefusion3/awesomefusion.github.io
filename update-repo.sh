@@ -14,8 +14,8 @@ set -euo pipefail
 # ---- Edit these to match your repo ----
 ORIGIN="awesomefusion"
 LABEL="awesomefusion"
-DESCRIPTION="Petal, Nebula, Sky & Sydney for iOS 16"
-ARCHITECTURES="iphoneos-arm64"
+DESCRIPTION="Petal, Nebula, Sky & Sydney for iOS 16, plus iOS 8 packages"
+ARCHITECTURES="iphoneos-arm64 iphoneos-arm"
 DEBS_DIR="debs"
 # ---------------------------------------
 

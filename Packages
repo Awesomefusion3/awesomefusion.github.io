@@ -81,3 +81,21 @@ Header: file:///var/jb/Library/PreferenceBundles/SydneyPrefs.bundle/SileoHeaderS
 Icon: file:///var/jb/Library/PreferenceBundles/SydneyPrefs.bundle/SydneyIcon.png
 Name: Sydney
 
+Package: com.local.gsaport-ios8
+Version: 2.4.8-7+ios8
+Architecture: iphoneos-arm
+Maintainer: local
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 8.0), firmware (<< 9.0)
+Conflicts: com.podpod123.gsaport
+Replaces: com.podpod123.gsaport
+Provides: com.podpod123.gsaport
+Filename: ./debs/GSAPort-2.4.8-7-ios8.deb
+Size: 2795660
+MD5sum: 5e85a74092a0429696af32fbf2149ecf
+SHA1: dedffa6aed3b50e93176520f71119b4abfccf5f7
+SHA256: c90ea93bdce5f1dbb2b930e91f89fe1bd1296496d3434ff442b08d081bc25ce3
+Section: Tweaks
+Description: GSAPort 2.4.8 by Pod, adapted for iOS 8.x (tested on iPhone 6, iOS 8.4.1). Brings Apple's GrandSlam Authentication protocol to the iOS 8 Apple ID / iCloud login. Works on 32-bit and 64-bit devices. Includes the original GSAPort, FindMyRegX, FindMyVersionSpoof and a small helper (GSAPortSession) so iOS 8's NSURLSession requests are handled too. After you receive your verification code, enter ONLY that in the password field. WILL NOT WORK WITH SMS VERIFICATION. TRUSTED DEVICE CODES ONLY.
+Author: Pod <pod@podpod123.com> (original GSAPort)
+Name: GSAPort (iOS 8 fix)
+
