@@ -1,16 +1,17 @@
 Package: com.awesomefusion.flick
-Version: 1.0~b1
+Version: 1.0~b4
 Architecture: iphoneos-arm64
 Maintainer: awesomefusion
-Installed-Size: 772
+Installed-Size: 2288
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.0)
-Filename: ./debs/Flick-1.0-b1.deb
-Size: 301136
-MD5sum: dae49dc4f3d203dafccf6cd6974c234f
-SHA1: 199f0f5d6962b39239c2504c656873201d21a15a
-SHA256: 0fbe88f7a8082c9812e6881b6c3861d998a4128b7a3ba09b1ed195df19ea6f92
+Suggests: com.opa334.ccsupport
+Filename: ./debs/Flick-1.0-b4.deb
+Size: 1526858
+MD5sum: 7eac87733f6df72e9a8bd58b8f89a8f1
+SHA1: cba3b9d913502c286c731dc3e0d07ad0432f43dd
+SHA256: 08ccc0689514fb3d60f7a40848113a3d6a8ceb7258c4b6ad27d8d2bec5e72eeb
 Section: Tweaks
-Description: Turn the mute switch into an Action button.  • Switch on runs your action, switch off turns it off • Silent Mode, Focus, Camera, Flashlight, Voice Memos, Translate, Magnifier, Controls, Shortcut, Accessibility • A small alert shows what is on or off • Ringing stays the way you left it
+Description: Turn the mute switch into an Action button.  • Switch on runs your action, switch off turns it off • Silent Mode, Focus, Camera, Flashlight, Voice Memos, Translate, Magnifier, Controls, Shortcut, Accessibility • A small alert shows what is on or off • Ringing stays the way you left it • Silent Mode toggle for Control Center (needs CCSupport)
 Author: awesomefusion
 Name: Flick
 
