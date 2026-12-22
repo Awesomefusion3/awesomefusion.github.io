@@ -1,20 +1,3 @@
-Package: com.awesomefusion.flick
-Version: 1.0~b4
-Architecture: iphoneos-arm64
-Maintainer: awesomefusion
-Installed-Size: 2288
-Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.0)
-Suggests: com.opa334.ccsupport
-Filename: ./debs/Flick-1.0-b4.deb
-Size: 1526858
-MD5sum: 7eac87733f6df72e9a8bd58b8f89a8f1
-SHA1: cba3b9d913502c286c731dc3e0d07ad0432f43dd
-SHA256: 08ccc0689514fb3d60f7a40848113a3d6a8ceb7258c4b6ad27d8d2bec5e72eeb
-Section: Tweaks
-Description: Turn the mute switch into an Action button.  • Switch on runs your action, switch off turns it off • Silent Mode, Focus, Camera, Flashlight, Voice Memos, Translate, Magnifier, Controls, Shortcut, Accessibility • A small alert shows what is on or off • Ringing stays the way you left it • Silent Mode toggle for Control Center (needs CCSupport)
-Author: awesomefusion
-Name: Flick
-
 Package: com.awesomefusion.nebula
 Version: 1.0.1
 Architecture: iphoneos-arm64
@@ -76,6 +59,28 @@ Author: awesomefusion, aronsz26
 Header: file:///var/jb/Library/PreferenceBundles/LockScreenRestorePrefs.bundle/SileoHeaderSky.png
 Icon: file:///var/jb/Library/PreferenceBundles/LockScreenRestorePrefs.bundle/SkyIcon.png
 Name: Sky
+
+Package: com.awesomefusion.staccato
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: awesomefusion
+Installed-Size: 2336
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.0)
+Suggests: com.opa334.ccsupport
+Conflicts: com.awesomefusion.flick
+Replaces: com.awesomefusion.flick
+Provides: com.awesomefusion.flick
+Filename: ./debs/Staccato-1.0.deb
+Size: 1572906
+MD5sum: 00dfec33c42dafd14e6d2131a3a1f1eb
+SHA1: 1387c00d7a2973ccd81c1c28c2cb0320775125ee
+SHA256: ac190676e3630548f16073b52cd5d64e5b0b6ef351a56f0ca089854e13eabc26
+Section: Tweaks
+Description: Turns your iPhone's mute switch into an Action button. Flip it on to start something, flip it off to stop it. (Staccato is Apple's own internal name for the Action button.)  ACTIONS • Flashlight: light on, light off • Focus: start any of your Focuses, then end it • Camera, Voice Memos, Translate or Magnifier: open the app, then close it • Controls: Low Power Mode, Orientation Lock, Dark Mode, Airplane Mode, Wi-Fi or Bluetooth • Shortcut: run one shortcut for on, and another for off • Accessibility: AssistiveTouch, Color Filters, Reduce White Point, Smart Invert, Zoom or VoiceOver • Silent Mode or No Action  THE DETAILS • A settings page modeled on the real Action button's: a close-up of your iPhone's side, with a switch that lights up and moves when yours does • An alert at the top of the screen and a tap you can feel tell you what's on or off • Ringing stays the way you left it. Mute from Staccato's settings, or add the Silent Mode button to Control Center (needs CCSupport) • Works on the Lock Screen  Settings → Staccato. Starts turned off, and changes apply live. Made for iPhones with a mute switch on iOS 16.
+Author: awesomefusion
+Header: https://awesomefusion3.github.io/awesomefusion.github.io/assets/staccato/header.png
+Icon: https://awesomefusion3.github.io/awesomefusion.github.io/assets/staccato/icon.png
+Name: Staccato
 
 Package: com.awesomefusion.sydney
 Version: 1.0
