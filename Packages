@@ -1,3 +1,19 @@
+Package: com.awesomefusion.flick
+Version: 1.0~b1
+Architecture: iphoneos-arm64
+Maintainer: awesomefusion
+Installed-Size: 772
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0), firmware (<< 17.0)
+Filename: ./debs/Flick-1.0-b1.deb
+Size: 301136
+MD5sum: dae49dc4f3d203dafccf6cd6974c234f
+SHA1: 199f0f5d6962b39239c2504c656873201d21a15a
+SHA256: 0fbe88f7a8082c9812e6881b6c3861d998a4128b7a3ba09b1ed195df19ea6f92
+Section: Tweaks
+Description: Turn the mute switch into an Action button.  • Switch on runs your action, switch off turns it off • Silent Mode, Focus, Camera, Flashlight, Voice Memos, Translate, Magnifier, Controls, Shortcut, Accessibility • A small alert shows what is on or off • Ringing stays the way you left it
+Author: awesomefusion
+Name: Flick
+
 Package: com.awesomefusion.nebula
 Version: 1.0.1
 Architecture: iphoneos-arm64
